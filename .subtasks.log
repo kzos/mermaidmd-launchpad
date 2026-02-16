@@ -1,0 +1,8 @@
+watcher_started pid=1820
+environment_check_started
+environment_check_completed
+mermaid_asset_setup_started
+mermaid_asset_setup_completed
+e2e_test_started
+e2e_test_completed
+run_completed_successfully

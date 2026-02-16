@@ -1,0 +1,30 @@
+{
+  "name": "mermaidmd-launchpad",
+  "version": "1.0.0",
+  "description": "CLI markdown viewer with built-in Mermaid support",
+  "main": "src/cli.js",
+  "bin": {
+    "mdv": "src/cli.js"
+  },
+  "scripts": {
+    "start": "bash scripts/start-terminal.sh README.md",
+    "start:terminal": "bash scripts/start-terminal.sh README.md",
+    "start:browser": "bash scripts/start-browser.sh README.md",
+    "aliases:install": "bash scripts/install-aliases.sh",
+    "test": "bash scripts/test-e2e.sh",
+    "test:e2e": "bash scripts/test-e2e.sh",
+    "setup:mermaid": "bash scripts/setup-mermaid-asset.sh",
+    "validate:journaled": "bash scripts/run-with-journal.sh",
+    "journal:watch": "bash scripts/subtask-watcher.sh",
+    "journal:log": "bash scripts/log-subtask.sh"
+  },
+  "keywords": [
+    "markdown",
+    "viewer",
+    "mermaid",
+    "cli"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {}
+}
